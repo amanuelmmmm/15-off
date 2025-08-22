@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mo.css">
+</head>
+<body>
+    <div class="container">
+
+    </div>
+    <div id="modelbox">
+        <img src="IMG_20200413_162618.png">
+        <div class="offer-text">
+            <h2>Get 15% OFF</h2>
+            <small>on all beauty products</small>
+            <p>It is better if you take this huge chance ,
+                this offer is buy to you by Amanuel Melkamu
+            </p>
+            <form >
+                <input type="email" placeholder="email address">
+                
+                <button type="submit">subscribe</button>
+            </form>
+        </div>
+        <img src="cancel.png" class="close-icon" onclick="closemodel()">
+    </div>
+</body>
+<script>
+    let modelbox = document.getElementById("modelbox");
+
+    document.onmouseleave = function(){
+        modelbox.style.display = "block";
+    }
+    function closemodel(){
+        modelbox.style.display = "none";
+    }
+</script>
+</html>
